@@ -1,0 +1,36 @@
+Six borrowed faces, six doors by the sea.
+Find their real names and the numbers they keep.
+Follow the hand that drew them to where it learned.
+The seventh place waits where the first lessons began.
+Two registers remember; their numbers are not the same.
+Keep A to F in order, and seal what you find.
+
+SUBMISSION
+
+Use the coast district's original federal nomination, Item 7 tables.
+For each A-F building: original street number, printed continuation page,
+stories before "-story" in the Style cell, and historic style.
+Street tokens: ocean / collins. Style tokens: moderne (Moderne),
+deco_moderne (Dec. Mod.), med_revival (Med. Rev.); ignore "with tower".
+
+For the institution's original campus, use the institution-named federal
+district's NRIS and earliest/latest Periods of Significance years.
+For its first building and two attached halls, use the municipal landmarks
+report's LP digits, heading designation date and tax block.
+
+Complete these ten lines. Repeat the building row for B, C, D, E and F:
+leonida-double-register-v2
+A|street|address|page|stories|style
+B|street|address|page|stories|style
+C|street|address|page|stories|style
+D|street|address|page|stories|style
+E|street|address|page|stories|style
+F|street|address|page|stories|style
+coast|district_nris|date_entered
+campus|district_nris|earliest_period_year|latest_period_year
+landmark|lp_digits|designation_date|tax_block
+
+Coast date: original "Date Entered" on the nomination cover.
+Dates: YYYYMMDD. Digits only for numeric fields; preserve identifier zeros.
+Hash the ten ASCII lines with SHA-256: LF separators, no spaces or final
+newline. Submit flag{ followed by the 64 lowercase hex digits and }.
